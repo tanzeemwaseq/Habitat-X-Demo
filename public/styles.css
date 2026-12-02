@@ -1,0 +1,179 @@
+:root {
+  --cream: #f4f2ea;
+  --olive: #5d5d41;
+  --brown: #4b342e;
+  --bg: var(--cream);
+  --card: var(--cream);
+  --ink: var(--brown);
+  --line: color-mix(in srgb, var(--brown) 20%, transparent);
+  --focus: var(--olive);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: var(--brown);
+    --card: var(--brown);
+    --ink: var(--cream);
+    --line: color-mix(in srgb, var(--cream) 22%, transparent);
+    --focus: var(--cream);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Century Gothic", Futura, "Avenir Next", "Gill Sans", "Segoe UI", sans-serif;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.stage {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: clamp(1rem, 4vw, 2.5rem);
+}
+
+.card {
+  position: relative;
+  width: min(100%, 42rem);
+  background: var(--card);
+  border: 1px solid var(--line);
+}
+
+.mark {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1200 / 630;
+  overflow: hidden;
+  background: var(--card);
+}
+
+.mark__pair {
+  position: absolute;
+  inset: 0;
+}
+
+.mark__pair--dark {
+  display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  .mark__pair--light {
+    display: none;
+  }
+
+  .mark__pair--dark {
+    display: block;
+  }
+}
+
+.mark__layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+.mark__layer--fade {
+  opacity: 0;
+  animation: logo-crossfade 12s ease-in-out infinite;
+}
+
+@keyframes logo-crossfade {
+  0%,
+  38% {
+    opacity: 0;
+  }
+  50%,
+  88% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mark__layer--fade {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.35rem 1rem 1.1rem;
+}
+
+.social__link {
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+  text-decoration: none;
+  opacity: 0.78;
+  transition: opacity 180ms ease;
+}
+
+.social__link:hover,
+.social__link:focus-visible {
+  opacity: 1;
+}
+
+.social__link:focus-visible {
+  outline: 1px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.social__icon {
+  width: 1.05rem;
+  height: 1.05rem;
+  fill: currentColor;
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: min(100%, 24.5rem);
+  }
+
+  .social {
+    padding-bottom: 0.95rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social__link {
+    transition: none;
+  }
+}
