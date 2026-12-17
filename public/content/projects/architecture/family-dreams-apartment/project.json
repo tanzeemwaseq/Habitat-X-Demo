@@ -1,0 +1,33 @@
+{
+  "category": "architecture",
+  "slug": "family-dreams-apartment",
+  "name": "Family Dreams Apartment",
+  "type": "residential",
+  "location": "Block M, Bashundhara R/A, Dhaka, Bangladesh",
+  "locationBn": "বসুন্ধরা আবাসিক এলাকা, ঢাকা",
+  "year": "",
+  "status": "ongoing",
+  "featured": true,
+  "placeholder": false,
+  "scope": {
+    "en": "Architectural design — HabitatX",
+    "bn": "স্থাপত্য নকশা — HabitatX"
+  },
+  "description": {
+    "en": "Family Dreams Apartment is a residential development in Block M, Bashundhara Residential Area, Dhaka. On an 8-katha plot, this nine-storey building has two apartments per floor.\n\nThe project combines functional planning, contemporary architectural design, and comfortable everyday living—translating the idea of a family home into built form that balances practical needs with aspiration.",
+    "bn": "ঢাকার বসুন্ধরা আবাসিক এলাকার এম ব্লকে ৮ কাঠার প্লটের ওপর গড়ে ওঠা ফ্যামিলি ড্রিমস অ্যাপার্টমেন্ট। নয়তলা ভবনের প্রতিটি তলায় দুটি করে অ্যাপার্টমেন্ট। কার্যকর পরিকল্পনা, সমকালীন স্থাপত্যশৈলী আর স্বাচ্ছন্দ্যময় দৈনন্দিন জীবনের মধ্যে ভারসাম্য খুঁজে নিয়ে প্রকল্পটি \"পরিবারের ঘর\" ধারণাকে বাস্তবতা ও স্বপ্নের মিলনে রূপ দেয়।"
+  },
+  "facts": {
+    "en": "G+8 (9 floors) · 2 units per floor · 8 katha site · Under construction",
+    "bn": "নিচতলা+৮ তলা · প্রতি তলায় ২টি ইউনিট · ৮ কাঠা সাইট · নির্মাণাধীন"
+  },
+  "cover": "cover.jpg",
+  "gallery": [
+    "cover.jpg",
+    "gallery/922381806_122104224021555641_6592822098675455281_n.jpg",
+    "gallery/924153673_122104223889555641_608400440790318694_n.jpg",
+    "gallery/924584888_122104223949555641_5021977307807221647_n.jpg",
+    "gallery/928407793_122104223985555641_5697888546337195329_n.jpg",
+    "gallery/929131976_122104223787555641_2135608991494304940_n.jpg"
+  ]
+}

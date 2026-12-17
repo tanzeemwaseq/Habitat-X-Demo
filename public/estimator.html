@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cost estimator — HabitatX</title>
+    <meta name="description" content="Preliminary architecture and interior design fee estimators." />
+    <meta name="theme-color" content="#f4f2ea" />
+    <link rel="icon" href="brand/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon/favicon-brown-32.png" />
+    <link rel="apple-touch-icon" href="brand/favicon/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="estimate" data-root="">
+    <header id="site-header" class="site-header"></header>
+    <main id="main" data-estimator>
+      <section class="page-hero wrap">
+        <p class="eyebrow" data-i18n="estimate.eyebrow"></p>
+        <h1 data-i18n="estimate.title"></h1>
+        <p class="lede" data-i18n="estimate.lead"></p>
+      </section>
+      <section class="section wrap">
+        <p class="notice" data-i18n="estimate.demoNotice"></p>
+        <div class="tabs" role="tablist" style="margin-top:1.5rem">
+          <button class="tab" type="button" role="tab" data-tab="architecture" aria-selected="true" data-i18n="estimate.archTab"></button>
+          <button class="tab" type="button" role="tab" data-tab="interior" aria-selected="false" data-i18n="estimate.intTab"></button>
+        </div>
+
+        <div class="tab-panel" data-panel="architecture">
+          <div class="panel">
+            <h2 data-i18n="estimate.archTitle"></h2>
+            <form class="form" id="arch-form" novalidate>
+              <div class="form-row form-row--2">
+                <div class="field">
+                  <label for="arch-type" data-i18n="estimate.type"></label>
+                  <select id="arch-type" name="type" required>
+                    <option value="residential" data-i18n="estimate.type.residential"></option>
+                    <option value="commercial" data-i18n="estimate.type.commercial"></option>
+                    <option value="institutional" data-i18n="estimate.type.institutional"></option>
+                  </select>
+                  <p class="error" data-i18n="estimate.invalid"></p>
+                </div>
+                <div class="field">
+                  <label for="arch-floors" data-i18n="estimate.floors"></label>
+                  <input id="arch-floors" name="floors" type="number" min="1" max="40" value="2" required />
+                  <p class="error" data-i18n="estimate.invalid"></p>
+                </div>
+              </div>
+              <div class="form-row form-row--2">
+                <div class="field">
+                  <label for="arch-area" data-i18n="estimate.area"></label>
+                  <input id="arch-area" name="area" type="number" min="100" step="10" value="1800" required />
+                  <p class="error" data-i18n="estimate.invalid"></p>
+                </div>
+                <div class="field">
+                  <label for="arch-location" data-i18n="estimate.location"></label>
+                  <select id="arch-location" name="location" required>
+                    <option value="dhaka" data-i18n="estimate.loc.dhaka"></option>
+                    <option value="elsewhere" data-i18n="estimate.loc.elsewhere"></option>
+                    <option value="abroad" data-i18n="estimate.loc.abroad"></option>
+                  </select>
+                  <p class="error" data-i18n="estimate.invalid"></p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="arch-scope" data-i18n="estimate.scope"></label>
+                <select id="arch-scope" name="scope" required>
+                  <option value="concept" data-i18n="estimate.scope.concept"></option>
+                  <option value="design" data-i18n="estimate.scope.design"></option>
+                  <option value="full" data-i18n="estimate.scope.full"></option>
+                </select>
+                <p class="error" data-i18n="estimate.invalid"></p>
+              </div>
+              <p class="alert" data-arch-error hidden data-i18n="estimate.invalid"></p>
+              <button class="btn" type="submit" data-i18n="estimate.calculate"></button>
+            </form>
+            <div class="result success" data-arch-result hidden>
+              <p data-i18n="estimate.resultTitle"></p>
+              <p class="range" data-range></p>
+              <p data-i18n="estimate.resultNote"></p>
+              <button class="btn" type="button" data-quote data-i18n="estimate.quote"></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" data-panel="interior" hidden>
+          <div class="panel">
+            <h2 data-i18n="estimate.intTitle"></h2>
+            <form class="form" id="int-form" novalidate>
+              <div class="form-row form-row--2">
+                <div class="field">
+                  <label for="int-property" data-i18n="estimate.property"></label>
+                  <select id="int-property" name="property" required>
+                    <option value="apartment" data-i18n="estimate.prop.apartment"></option>
+                    <option value="house" data-i18n="estimate.prop.house"></option>
+                    <option value="office" data-i18n="estimate.prop.office"></option>
+                    <option value="hospitality" data-i18n="estimate.prop.hospitality"></option>
+                  </select>
+                  <p class="error" data-i18n="estimate.invalid"></p>
+                </div>
+                <div class="field">
+                  <label for="int-area" data-i18n="estimate.intArea"></label>
+                  <input id="int-area" name="area" type="number" min="100" step="10" value="1400" required />
+                  <p class="error" data-i18n="estimate.invalid"></p>
+                </div>
+              </div>
+              <div class="form-row form-row--2">
+                <div class="field">
+                  <label for="int-rooms" data-i18n="estimate.rooms"></label>
+                  <input id="int-rooms" name="rooms" type="number" min="1" max="40" value="5" required />
+                  <p class="error" data-i18n="estimate.invalid"></p>
+                </div>
+                <div class="field">
+                  <label for="int-location" data-i18n="estimate.location"></label>
+                  <select id="int-location" name="location" required>
+                    <option value="dhaka" data-i18n="estimate.loc.dhaka"></option>
+                    <option value="elsewhere" data-i18n="estimate.loc.elsewhere"></option>
+                    <option value="abroad" data-i18n="estimate.loc.abroad"></option>
+                  </select>
+                  <p class="error" data-i18n="estimate.invalid"></p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="int-scope" data-i18n="estimate.scope"></label>
+                <select id="int-scope" name="scope" required>
+                  <option value="concept" data-i18n="estimate.scope.concept"></option>
+                  <option value="design" data-i18n="estimate.scope.design"></option>
+                  <option value="full" data-i18n="estimate.scope.full"></option>
+                </select>
+                <p class="error" data-i18n="estimate.invalid"></p>
+              </div>
+              <p class="alert" data-int-error hidden data-i18n="estimate.invalid"></p>
+              <button class="btn" type="submit" data-i18n="estimate.calculate"></button>
+            </form>
+            <div class="result success" data-int-result hidden>
+              <p data-i18n="estimate.resultTitle"></p>
+              <p class="range" data-range></p>
+              <p data-i18n="estimate.resultNote"></p>
+              <button class="btn" type="button" data-quote data-i18n="estimate.quote"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="site-footer" class="site-footer"></footer>
+    <script src="js/layout.js" defer></script>
+    <script src="js/estimator.js" defer></script>
+    <script src="js/contact.js" defer></script>
+  </body>
+</html>

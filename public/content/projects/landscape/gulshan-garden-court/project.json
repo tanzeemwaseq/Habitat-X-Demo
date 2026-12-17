@@ -1,0 +1,26 @@
+{
+  "category": "landscape",
+  "slug": "gulshan-garden-court",
+  "name": "Gulshan Garden Court",
+  "type": "residential",
+  "location": "Gulshan, Dhaka",
+  "year": "2024",
+  "status": "completed",
+  "featured": false,
+  "scope": {
+    "en": "Landscape design",
+    "bn": "ল্যান্ডস্কেপ নকশা"
+  },
+  "description": {
+    "en": "Demo project. A residential garden court with shade trees, a water edge, and paving that stays cool underfoot.",
+    "bn": "ডেমো প্রকল্প। ছায়াগাছ, জলের কিনারা ও শীতল পেভিংসহ আবাসিক বাগান প্রাঙ্গণ।"
+  },
+  "placeholder": true,
+  "cover": "cover.svg",
+  "gallery": [
+    "cover.svg",
+    "gallery/01.svg",
+    "gallery/02.svg",
+    "gallery/03.svg"
+  ]
+}

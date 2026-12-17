@@ -1,0 +1,44 @@
+{
+  "_comment": "DEMO RATES ONLY. These figures are not HabitatX approved fees. Replace before any client-facing quotation use.",
+  "demo": true,
+  "currency": "BDT",
+  "rangeSpread": 0.15,
+  "architecture": {
+    "perSqFt": {
+      "residential": 45,
+      "commercial": 55,
+      "institutional": 50
+    },
+    "floorFactor": 0.08,
+    "location": {
+      "dhaka": 1,
+      "elsewhere": 0.9,
+      "abroad": 1.25
+    },
+    "scope": {
+      "concept": 0.45,
+      "design": 0.7,
+      "full": 1
+    }
+  },
+  "interior": {
+    "perSqFt": {
+      "apartment": 80,
+      "house": 90,
+      "office": 70,
+      "hospitality": 100
+    },
+    "includedRooms": 3,
+    "extraRoom": 2500,
+    "location": {
+      "dhaka": 1,
+      "elsewhere": 0.9,
+      "abroad": 1.25
+    },
+    "scope": {
+      "concept": 0.45,
+      "design": 0.7,
+      "full": 1
+    }
+  }
+}

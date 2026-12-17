@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — HabitatX</title>
+    <meta name="description" content="Contact HabitatX or request a Google Meet or in-person meeting." />
+    <meta name="theme-color" content="#f4f2ea" />
+    <link rel="icon" href="brand/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon/favicon-brown-32.png" />
+    <link rel="apple-touch-icon" href="brand/favicon/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="contact" data-root="">
+    <header id="site-header" class="site-header"></header>
+    <main id="main">
+      <section class="page-hero wrap">
+        <p class="eyebrow" data-i18n="contact.eyebrow"></p>
+        <h1 data-i18n="contact.title"></h1>
+        <p class="lede" data-i18n="contact.lead"></p>
+      </section>
+
+      <section class="section wrap">
+        <div class="info-grid">
+          <div>
+            <h2 data-i18n="contact.office"></h2>
+            <p data-site-office></p>
+            <p data-site-phone></p>
+            <p><a data-site-email data-fill href="mailto:hello@habitatx.net"></a></p>
+            <div class="btn-row">
+              <a class="btn" data-site-whatsapp href="#" rel="noopener noreferrer" target="_blank" data-i18n="contact.whatsapp"></a>
+              <a class="btn btn--ghost" data-site-email href="mailto:hello@habitatx.net" data-i18n="contact.emailLink"></a>
+            </div>
+            <div class="download" style="margin-top:1.5rem">
+              <div>
+                <strong data-i18n="download.title"></strong>
+                <p data-i18n="download.meta"></p>
+              </div>
+              <a class="btn btn--ghost" data-pdf href="content/downloads/habitatx-company-profile.pdf" download data-i18n="download.action"></a>
+            </div>
+          </div>
+          <div class="map-frame" data-i18n="contact.map"></div>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="wrap split">
+          <div>
+            <h2 data-i18n="contact.inquiryTitle"></h2>
+            <form class="form" id="inquiry-form" novalidate>
+              <div class="field">
+                <label for="inq-name" data-i18n="contact.name"></label>
+                <input id="inq-name" name="name" autocomplete="name" required />
+                <p class="error" data-i18n="contact.required"></p>
+              </div>
+              <div class="field">
+                <label for="inq-email" data-i18n="contact.email"></label>
+                <input id="inq-email" name="email" type="email" autocomplete="email" required />
+                <p class="error" data-i18n="contact.required"></p>
+              </div>
+              <div class="field">
+                <label for="inq-phone" data-i18n="contact.phone"></label>
+                <input id="inq-phone" name="phone" type="tel" autocomplete="tel" />
+              </div>
+              <div class="field">
+                <label for="inq-message" data-i18n="contact.message"></label>
+                <textarea id="inq-message" name="message" required></textarea>
+                <p class="error" data-i18n="contact.required"></p>
+              </div>
+              <p class="alert" data-form-error hidden data-i18n="contact.required"></p>
+              <p class="success" data-form-success hidden data-i18n="contact.inquirySuccess"></p>
+              <button class="btn" type="submit" data-i18n="contact.sendInquiry"></button>
+            </form>
+          </div>
+
+          <div>
+            <h2 data-i18n="contact.bookingTitle"></h2>
+            <p class="lede" data-i18n="contact.bookingLead"></p>
+            <form class="form" id="booking-form" novalidate>
+              <div class="choice-row">
+                <label class="choice">
+                  <input type="radio" name="mode" value="meet" checked />
+                  <span>
+                    <strong data-i18n="contact.meet"></strong>
+                    <span data-i18n="contact.meetLead"></span>
+                  </span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="mode" value="in-person" />
+                  <span>
+                    <strong data-i18n="contact.person"></strong>
+                    <span data-i18n="contact.personLead"></span>
+                  </span>
+                </label>
+              </div>
+              <div class="form-row form-row--2">
+                <div class="field">
+                  <label for="book-date" data-i18n="contact.date"></label>
+                  <input id="book-date" name="date" type="date" required />
+                  <p class="error" data-i18n="contact.required"></p>
+                </div>
+                <div class="field">
+                  <label for="book-time" data-i18n="contact.time"></label>
+                  <input id="book-time" name="time" type="time" required />
+                  <p class="error" data-i18n="contact.required"></p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="book-name" data-i18n="contact.name"></label>
+                <input id="book-name" name="name" autocomplete="name" required />
+                <p class="error" data-i18n="contact.required"></p>
+              </div>
+              <div class="form-row form-row--2">
+                <div class="field">
+                  <label for="book-email" data-i18n="contact.email"></label>
+                  <input id="book-email" name="email" type="email" autocomplete="email" required />
+                  <p class="error" data-i18n="contact.required"></p>
+                </div>
+                <div class="field">
+                  <label for="book-phone" data-i18n="contact.phone"></label>
+                  <input id="book-phone" name="phone" type="tel" autocomplete="tel" required />
+                  <p class="error" data-i18n="contact.required"></p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="book-message" data-i18n="contact.message"></label>
+                <textarea id="book-message" name="message" required></textarea>
+                <p class="error" data-i18n="contact.required"></p>
+              </div>
+              <p class="alert" data-form-error hidden data-i18n="contact.required"></p>
+              <p class="success" data-form-success hidden data-i18n="contact.bookingSuccess"></p>
+              <button class="btn" type="submit" data-i18n="contact.sendRequest"></button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="site-footer" class="site-footer"></footer>
+    <script src="js/layout.js" defer></script>
+    <script src="js/contact.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "category": "landscape",
+  "slug": "savar-campus-grounds",
+  "name": "Savar Campus Grounds",
+  "type": "institutional",
+  "location": "Savar",
+  "year": "2025",
+  "status": "ongoing",
+  "featured": false,
+  "scope": {
+    "en": "Campus landscape",
+    "bn": "ক্যাম্পাস ল্যান্ডস্কেপ"
+  },
+  "description": {
+    "en": "Demo project. Campus grounds linking buildings with planted walks, gathering lawns, and rain gardens.",
+    "bn": "ডেমো প্রকল্প। রোপিত পথ, জমায়েতের লন ও বৃষ্টির বাগান দিয়ে ভবনগুলো যুক্ত করা ক্যাম্পাস প্রাঙ্গণ।"
+  },
+  "placeholder": true,
+  "cover": "cover.svg",
+  "gallery": [
+    "cover.svg",
+    "gallery/01.svg",
+    "gallery/02.svg",
+    "gallery/03.svg"
+  ]
+}

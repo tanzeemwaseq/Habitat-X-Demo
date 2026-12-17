@@ -1,0 +1,31 @@
+{
+  "category": "architecture",
+  "slug": "seba-tower",
+  "name": "SEBA Tower",
+  "type": "commercial",
+  "location": "Bogura, Bangladesh",
+  "year": "",
+  "status": "ongoing",
+  "featured": true,
+  "placeholder": false,
+  "scope": {
+    "en": "Mixed-use architecture — HabitatX with Inland Green",
+    "bn": "মিশ্র-ব্যবহার স্থাপত্য — HabitatX ও Inland Green"
+  },
+  "description": {
+    "en": "SEBA Tower is a ten-storey mixed-use development in Bogura, bringing commercial activity and contemporary residential living together within a thoughtfully planned architectural framework.\n\nOn a 12.5-katha plot, the ground and first floors serve commercial functions; the upper eight floors hold residential space with six spacious three-bedroom apartments per floor—48 units in total.\n\nContemporary design, efficient planning, and a careful integration of uses respond to the evolving needs of modern urban living.",
+    "bn": "বগুড়ায় অবস্থিত ১০ তলাবিশিষ্ট মিশ্র-ব্যবহার ভবন SEBA Tower বাণিজ্যিক কার্যক্রম ও আধুনিক আবাসিক জীবনযাপনকে সুপরিকল্পিত স্থাপত্যে একসঙ্গে নিয়ে আসে। ১২.৫ কাঠা জমির ওপর নিচতলা ও প্রথম তলা বাণিজ্যিক, ওপরের আটটি তলা আবাসিক—প্রতি তলায় ছয়টি করে ৩ বেডরুমের অ্যাপার্টমেন্ট, মোট ৪৮টি ইউনিট।"
+  },
+  "facts": {
+    "en": "10 floors · G+1 commercial · 48 apartments (3BHK) · 12.5 katha · Under construction",
+    "bn": "১০ তলা · নিচতলা+১ বাণিজ্যিক · ৪৮টি অ্যাপার্টমেন্ট (৩ বেড) · ১২.৫ কাঠা · নির্মাণাধীন"
+  },
+  "cover": "cover.jpg",
+  "gallery": [
+    "cover.jpg",
+    "gallery/923705436_122114585655555641_5063577986957545230_n.jpg",
+    "gallery/924128974_122114585709555641_3123926292266342418_n.jpg",
+    "gallery/933946574_122114585733555641_1233588789141086450_n.jpg",
+    "gallery/935540593_122114585613555641_1455469746028099900_n.jpg"
+  ]
+}

@@ -6,126 +6,156 @@
     <title>HabitatX – Architecture | Interior | Landscape</title>
     <meta
       name="description"
-      content="HabitatX is an architecture, interior, and landscape practice. A full website is on the way."
+      content="HabitatX is an architecture, interior, and landscape practice based in Dhaka."
     />
     <link rel="canonical" href="https://habitatx.net/" />
-
-    <meta name="theme-color" content="#f4f2ea" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#4b342e" media="(prefers-color-scheme: dark)" />
-    <meta name="color-scheme" content="light dark" />
-
+    <meta name="theme-color" content="#f4f2ea" />
+    <meta name="color-scheme" content="light" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="HabitatX" />
     <meta property="og:title" content="HabitatX – Architecture | Interior | Landscape" />
-    <meta
-      property="og:description"
-      content="HabitatX is an architecture, interior, and landscape practice. A full website is on the way."
-    />
+    <meta property="og:description" content="Architecture, interior, and landscape design." />
     <meta property="og:url" content="https://habitatx.net/" />
     <meta property="og:image" content="https://habitatx.net/brand/png/social/og-offwhite-brown.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="HabitatX – Architecture | Interior | Landscape" />
-    <meta
-      name="twitter:description"
-      content="HabitatX is an architecture, interior, and landscape practice. A full website is on the way."
-    />
-    <meta name="twitter:image" content="https://habitatx.net/brand/png/social/og-offwhite-brown.png" />
-
     <link rel="icon" href="brand/favicon/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon/favicon-brown-32.png" />
     <link rel="icon" type="image/svg+xml" href="brand/svg/favicon/symbol-brown.svg" />
     <link rel="apple-touch-icon" href="brand/favicon/apple-touch-icon.png" />
-
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      rel="preload"
-      as="image"
-      href="brand/svg/social/og-offwhite-brown.svg"
-      media="(prefers-color-scheme: light)"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600&display=swap"
+      rel="stylesheet"
     />
-    <link
-      rel="preload"
-      as="image"
-      href="brand/svg/social/og-offwhite-olive.svg"
-      media="(prefers-color-scheme: light)"
-    />
-    <link rel="preload" as="image" href="brand/svg/social/og-brown.svg" media="(prefers-color-scheme: dark)" />
-    <link rel="preload" as="image" href="brand/svg/social/og-olive.svg" media="(prefers-color-scheme: dark)" />
-
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
-    <main class="stage">
-      <article class="card">
-        <h1 class="sr-only">HabitatX – Architecture | Interior | Landscape</h1>
-
-        <div class="mark" aria-hidden="true">
-          <div class="mark__pair mark__pair--light">
-            <img
-              class="mark__layer mark__layer--base"
-              src="brand/svg/social/og-offwhite-brown.svg"
-              width="1200"
-              height="630"
-              alt=""
-            />
-            <img
-              class="mark__layer mark__layer--fade"
-              src="brand/svg/social/og-offwhite-olive.svg"
-              width="1200"
-              height="630"
-              alt=""
-            />
+  <body data-page="home" data-root="">
+    <header id="site-header" class="site-header"></header>
+    <main id="main">
+      <section class="hero" data-hero tabindex="0" aria-roledescription="carousel" aria-label="Studio introduction">
+        <div class="hero__slides">
+          <div class="hero__slide is-active">
+            <img src="content/hero/01.svg" alt="" width="1920" height="1080" />
           </div>
-          <div class="mark__pair mark__pair--dark">
-            <img
-              class="mark__layer mark__layer--base"
-              src="brand/svg/social/og-brown.svg"
-              width="1200"
-              height="630"
-              alt=""
-            />
-            <img
-              class="mark__layer mark__layer--fade"
-              src="brand/svg/social/og-olive.svg"
-              width="1200"
-              height="630"
-              alt=""
-            />
+          <div class="hero__slide">
+            <img src="content/hero/02.svg" alt="" width="1920" height="1080" />
+          </div>
+          <div class="hero__slide">
+            <img src="content/hero/03.svg" alt="" width="1920" height="1080" />
+          </div>
+          <div class="hero__slide">
+            <img src="content/hero/04.svg" alt="" width="1920" height="1080" />
           </div>
         </div>
+        <div class="hero__veil"></div>
+        <div class="wrap hero__content">
+          <p class="hero__kicker" data-i18n="home.kicker"></p>
+          <h1 data-i18n="home.heroTitle"></h1>
+          <p data-i18n="home.heroLead"></p>
+          <div class="btn-row">
+            <a class="btn btn--light" href="projects/index.html" data-i18n="home.explore"></a>
+            <a class="btn btn--ghost" href="contact.html" data-i18n="home.book" style="color:#f4f2ea;border-color:rgba(244,242,234,.45)"></a>
+          </div>
+        </div>
+        <div class="hero__controls">
+          <button class="hero__btn" type="button" data-hero-prev data-i18n-aria="home.prev">‹</button>
+          <div class="hero__dots" data-hero-dots></div>
+          <button class="hero__btn" type="button" data-hero-next data-i18n-aria="home.next">›</button>
+          <button class="hero__btn" type="button" data-hero-pause data-i18n-aria="home.pause">❚❚</button>
+        </div>
+      </section>
 
-        <nav class="social" aria-label="HabitatX on social media">
-          <a
-            class="social__link"
-            href="https://www.facebook.com/profile.php?id=61596669230507"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                d="M14.5 8.5h2.25V5.6c-.39-.05-1.72-.17-3.28-.17-3.25 0-5.47 1.98-5.47 5.62v3.15H5.5v3.3h2.5V22h3.3v-4.5h2.48l.47-3.3h-2.95v-2.73c0-.95.26-1.6 1.7-1.6z"
-              />
-            </svg>
-            <span class="sr-only">Facebook</span>
-          </a>
-          <a
-            class="social__link"
-            href="https://www.instagram.com/habitatx.archi/"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true">
-              <rect x="3.5" y="3.5" width="17" height="17" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.5" />
-              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5" />
-              <circle cx="17.2" cy="6.8" r="1" />
-            </svg>
-            <span class="sr-only">Instagram</span>
-          </a>
-        </nav>
-      </article>
+      <section class="section">
+        <div class="wrap split">
+          <div>
+            <p class="eyebrow" data-i18n="home.introEyebrow"></p>
+            <h2 data-i18n="home.introTitle"></h2>
+            <p class="lede" data-i18n="home.introBody"></p>
+            <a class="btn btn--ghost" href="about.html" data-i18n="home.aboutLink"></a>
+          </div>
+          <div class="frame frame--cover">
+            <img src="content/hero/04.svg" alt="" width="1200" height="800" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" data-i18n="home.projectsEyebrow"></p>
+              <h2 data-i18n="home.projectsTitle"></h2>
+              <p class="lede" data-i18n="home.projectsLead"></p>
+            </div>
+            <a class="btn btn--ghost" href="projects/index.html" data-i18n="home.viewAll"></a>
+          </div>
+          <div class="project-grid project-grid--featured" data-featured-projects></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" data-i18n="home.servicesEyebrow"></p>
+              <h2 data-i18n="home.servicesTitle"></h2>
+              <p class="lede" data-i18n="home.servicesLead"></p>
+            </div>
+            <a class="btn btn--ghost" href="services.html" data-i18n="nav.services"></a>
+          </div>
+          <div class="service-grid">
+            <article class="service-card">
+              <h3 data-i18n="services.archTitle"></h3>
+              <p data-i18n="services.archBody"></p>
+            </article>
+            <article class="service-card">
+              <h3 data-i18n="services.intTitle"></h3>
+              <p data-i18n="services.intBody"></p>
+            </article>
+            <article class="service-card">
+              <h3 data-i18n="services.landTitle"></h3>
+              <p data-i18n="services.landBody"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="wrap split split--flip">
+          <div class="split__media frame frame--cover">
+            <img src="content/hero/02.svg" alt="" />
+          </div>
+          <div>
+            <p class="eyebrow" data-i18n="home.studioEyebrow"></p>
+            <h2 data-i18n="home.studioTitle"></h2>
+            <p class="lede" data-i18n="home.studioBody"></p>
+            <div class="download" style="margin-top:1.25rem">
+              <div>
+                <strong data-i18n="download.title"></strong>
+                <p data-i18n="download.meta"></p>
+              </div>
+              <a class="btn" data-pdf href="content/downloads/habitatx-company-profile.pdf" download data-i18n="home.download"></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="wrap">
+          <h2 data-i18n="home.ctaTitle"></h2>
+          <p data-i18n="home.ctaBody"></p>
+          <div class="btn-row">
+            <a class="btn btn--light" href="contact.html" data-i18n="home.book"></a>
+            <a class="btn btn--ghost" href="estimator.html" data-i18n="nav.estimate" style="color:#f4f2ea;border-color:rgba(244,242,234,.4)"></a>
+          </div>
+        </div>
+      </section>
     </main>
-
-    <script src="script.js" defer></script>
+    <footer id="site-footer" class="site-footer"></footer>
+    <script src="js/layout.js" defer></script>
+    <script src="js/hero.js" defer></script>
+    <script src="js/projects.js" defer></script>
+    <script src="js/contact.js" defer></script>
   </body>
 </html>

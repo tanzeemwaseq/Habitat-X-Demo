@@ -1,0 +1,144 @@
+{
+  "projects": [
+    {
+      "slug": "family-dreams-apartment",
+      "name": "Family Dreams Apartment",
+      "category": "architecture",
+      "type": "residential",
+      "location": "Block M, Bashundhara R/A, Dhaka, Bangladesh",
+      "year": "",
+      "status": "ongoing",
+      "featured": true,
+      "placeholder": false,
+      "cover": "content/projects/architecture/family-dreams-apartment/cover.jpg",
+      "gallery": [
+        "content/projects/architecture/family-dreams-apartment/cover.jpg",
+        "content/projects/architecture/family-dreams-apartment/gallery/922381806_122104224021555641_6592822098675455281_n.jpg",
+        "content/projects/architecture/family-dreams-apartment/gallery/924153673_122104223889555641_608400440790318694_n.jpg",
+        "content/projects/architecture/family-dreams-apartment/gallery/924584888_122104223949555641_5021977307807221647_n.jpg",
+        "content/projects/architecture/family-dreams-apartment/gallery/928407793_122104223985555641_5697888546337195329_n.jpg",
+        "content/projects/architecture/family-dreams-apartment/gallery/929131976_122104223787555641_2135608991494304940_n.jpg"
+      ],
+      "path": "projects/architecture/family-dreams-apartment/index.html"
+    },
+    {
+      "slug": "seba-tower",
+      "name": "SEBA Tower",
+      "category": "architecture",
+      "type": "commercial",
+      "location": "Bogura, Bangladesh",
+      "year": "",
+      "status": "ongoing",
+      "featured": true,
+      "placeholder": false,
+      "cover": "content/projects/architecture/seba-tower/cover.jpg",
+      "gallery": [
+        "content/projects/architecture/seba-tower/cover.jpg",
+        "content/projects/architecture/seba-tower/gallery/923705436_122114585655555641_5063577986957545230_n.jpg",
+        "content/projects/architecture/seba-tower/gallery/924128974_122114585709555641_3123926292266342418_n.jpg",
+        "content/projects/architecture/seba-tower/gallery/933946574_122114585733555641_1233588789141086450_n.jpg",
+        "content/projects/architecture/seba-tower/gallery/935540593_122114585613555641_1455469746028099900_n.jpg"
+      ],
+      "path": "projects/architecture/seba-tower/index.html"
+    },
+    {
+      "slug": "httpool-office",
+      "name": "httpool Office",
+      "category": "interior",
+      "type": "commercial",
+      "location": "Dhaka, Bangladesh",
+      "year": "",
+      "status": "completed",
+      "featured": true,
+      "placeholder": false,
+      "cover": "content/projects/interior/httpool-office/cover.jpg",
+      "gallery": [
+        "content/projects/interior/httpool-office/cover.jpg",
+        "content/projects/interior/httpool-office/gallery/911553412_122098044183555641_1548803248784939523_n.jpg",
+        "content/projects/interior/httpool-office/gallery/912569764_122098044117555641_8178290084241046198_n.jpg",
+        "content/projects/interior/httpool-office/gallery/912569775_122098044399555641_2308123516438842037_n.jpg",
+        "content/projects/interior/httpool-office/gallery/913592626_122098044177555641_8036572878561715906_n.jpg",
+        "content/projects/interior/httpool-office/gallery/913966752_122098044123555641_545038357880324697_n.jpg",
+        "content/projects/interior/httpool-office/gallery/914149670_122098044357555641_6174662430657542208_n.jpg"
+      ],
+      "path": "projects/interior/httpool-office/index.html"
+    },
+    {
+      "slug": "khan-palace",
+      "name": "Khan Palace Interior",
+      "category": "interior",
+      "type": "residential",
+      "location": "Bashundhara R/A, Dhaka, Bangladesh",
+      "year": "",
+      "status": "completed",
+      "featured": true,
+      "placeholder": false,
+      "cover": "content/projects/interior/khan-palace/cover.jpg",
+      "gallery": [
+        "content/projects/interior/khan-palace/cover.jpg",
+        "content/projects/interior/khan-palace/gallery/914139890_122097455139555641_96722304347656203_n.jpg",
+        "content/projects/interior/khan-palace/gallery/915219844_122097455397555641_5703212087086410750_n.jpg",
+        "content/projects/interior/khan-palace/gallery/915320888_122097455127555641_2542456082844130865_n.jpg",
+        "content/projects/interior/khan-palace/gallery/915632966_122097455205555641_1814733767752146339_n.jpg"
+      ],
+      "path": "projects/interior/khan-palace/index.html"
+    },
+    {
+      "slug": "dhanmondi-terrace",
+      "name": "Dhanmondi Roof Terrace",
+      "category": "landscape",
+      "type": "residential",
+      "location": "Dhanmondi, Dhaka",
+      "year": "2023",
+      "status": "completed",
+      "featured": false,
+      "placeholder": true,
+      "cover": "content/projects/landscape/dhanmondi-terrace/cover.svg",
+      "gallery": [
+        "content/projects/landscape/dhanmondi-terrace/cover.svg",
+        "content/projects/landscape/dhanmondi-terrace/gallery/01.svg",
+        "content/projects/landscape/dhanmondi-terrace/gallery/02.svg",
+        "content/projects/landscape/dhanmondi-terrace/gallery/03.svg"
+      ],
+      "path": "projects/landscape/dhanmondi-terrace/index.html"
+    },
+    {
+      "slug": "gulshan-garden-court",
+      "name": "Gulshan Garden Court",
+      "category": "landscape",
+      "type": "residential",
+      "location": "Gulshan, Dhaka",
+      "year": "2024",
+      "status": "completed",
+      "featured": false,
+      "placeholder": true,
+      "cover": "content/projects/landscape/gulshan-garden-court/cover.svg",
+      "gallery": [
+        "content/projects/landscape/gulshan-garden-court/cover.svg",
+        "content/projects/landscape/gulshan-garden-court/gallery/01.svg",
+        "content/projects/landscape/gulshan-garden-court/gallery/02.svg",
+        "content/projects/landscape/gulshan-garden-court/gallery/03.svg"
+      ],
+      "path": "projects/landscape/gulshan-garden-court/index.html"
+    },
+    {
+      "slug": "savar-campus-grounds",
+      "name": "Savar Campus Grounds",
+      "category": "landscape",
+      "type": "institutional",
+      "location": "Savar",
+      "year": "2025",
+      "status": "ongoing",
+      "featured": false,
+      "placeholder": true,
+      "cover": "content/projects/landscape/savar-campus-grounds/cover.svg",
+      "gallery": [
+        "content/projects/landscape/savar-campus-grounds/cover.svg",
+        "content/projects/landscape/savar-campus-grounds/gallery/01.svg",
+        "content/projects/landscape/savar-campus-grounds/gallery/02.svg",
+        "content/projects/landscape/savar-campus-grounds/gallery/03.svg"
+      ],
+      "path": "projects/landscape/savar-campus-grounds/index.html"
+    }
+  ]
+}

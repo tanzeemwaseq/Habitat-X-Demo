@@ -1,0 +1,31 @@
+{
+  "category": "interior",
+  "slug": "khan-palace",
+  "name": "Khan Palace Interior",
+  "type": "residential",
+  "location": "Bashundhara R/A, Dhaka, Bangladesh",
+  "year": "",
+  "status": "completed",
+  "featured": true,
+  "placeholder": false,
+  "scope": {
+    "en": "Residential interior — HabitatX Design Team",
+    "bn": "আবাসিক অভ্যন্তর — HabitatX Design Team"
+  },
+  "description": {
+    "en": "A home that feels distinctly your own.\n\nWarm wood finishes, subtle textures, soft lighting, and contemporary details give every space a cohesive, personal character.\n\nFrom comfortable bedrooms to inviting living and dining areas, each corner is designed for a harmonious balance of comfort, individuality, and refined aesthetics.",
+    "bn": "একটি ঘর, যা একান্তই আপনার। কাঠের উষ্ণতা, মৃদু বুনট, নরম আলো আর সমকালীন খুঁটিনাটি—প্রতিটি পরিসর পেয়েছে একসূত্রে বাঁধা এক আত্মিক রূপ। আরামদায়ক শোবার ঘর থেকে বসার ও খাবার জায়গা—স্বাচ্ছন্দ্য, ব্যক্তিত্ব আর রুচির সুন্দর ভারসাম্য।"
+  },
+  "facts": {
+    "en": "Residential interior design",
+    "bn": "আবাসিক ইন্টেরিয়র নকশা"
+  },
+  "cover": "cover.jpg",
+  "gallery": [
+    "cover.jpg",
+    "gallery/914139890_122097455139555641_96722304347656203_n.jpg",
+    "gallery/915219844_122097455397555641_5703212087086410750_n.jpg",
+    "gallery/915320888_122097455127555641_2542456082844130865_n.jpg",
+    "gallery/915632966_122097455205555641_1814733767752146339_n.jpg"
+  ]
+}

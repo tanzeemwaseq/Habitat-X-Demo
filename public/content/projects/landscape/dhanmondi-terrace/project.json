@@ -1,0 +1,26 @@
+{
+  "category": "landscape",
+  "slug": "dhanmondi-terrace",
+  "name": "Dhanmondi Roof Terrace",
+  "type": "residential",
+  "location": "Dhanmondi, Dhaka",
+  "year": "2023",
+  "status": "completed",
+  "featured": false,
+  "scope": {
+    "en": "Roof landscape",
+    "bn": "ছাদ ল্যান্ডস্কেপ"
+  },
+  "description": {
+    "en": "Demo project. A roof terrace with planters, a light pergola, and seating for evening use.",
+    "bn": "ডেমো প্রকল্প। টব, হালকা পারগোলা ও সন্ধ্যার আসনসহ ছাদ টেরেস।"
+  },
+  "placeholder": true,
+  "cover": "cover.svg",
+  "gallery": [
+    "cover.svg",
+    "gallery/01.svg",
+    "gallery/02.svg",
+    "gallery/03.svg"
+  ]
+}

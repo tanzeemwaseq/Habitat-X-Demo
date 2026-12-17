@@ -1,0 +1,33 @@
+{
+  "category": "interior",
+  "slug": "httpool-office",
+  "name": "httpool Office",
+  "type": "commercial",
+  "location": "Dhaka, Bangladesh",
+  "year": "",
+  "status": "completed",
+  "featured": true,
+  "placeholder": false,
+  "scope": {
+    "en": "Workplace interior — HabitatX with Alter Architects & Associates",
+    "bn": "কর্মক্ষেত্র অভ্যন্তর — HabitatX ও Alter Architects & Associates"
+  },
+  "description": {
+    "en": "Designed for collaboration, creativity, and connection, the httpool office reimagines the contemporary workplace as a dynamic, interactive environment.\n\nAn open-plan workspace, sculptural curved partitions, playful geometric elements, and vibrant brand-inspired details create a distinctive spatial experience.\n\nBreakout zones, collaborative meeting spaces, a dedicated event room, and an outdoor terrace give teams varied settings to work, connect, and unwind—a balance of functionality, openness, and playful expression.",
+    "bn": "সহযোগিতা, সৃজনশীলতা ও সংযোগের জন্য ডিজাইন করা httpool অফিস সমকালীন কর্মক্ষেত্রকে একটি গতিশীল, আন্তঃক্রিয়াশীল পরিবেশ হিসেবে নতুনভাবে ভাবেছে। খোলা-plan কাজের স্থান, বক্র বিভাজন, জ্যামিতিক উপাদান ও ব্র্যান্ড-পরিচায়িত বিস্তারিত এক অনন্য অভিজ্ঞতা তৈরি করে।"
+  },
+  "facts": {
+    "en": "Commercial office interior",
+    "bn": "বাণিজ্যিক অফিস অভ্যন্তর"
+  },
+  "cover": "cover.jpg",
+  "gallery": [
+    "cover.jpg",
+    "gallery/911553412_122098044183555641_1548803248784939523_n.jpg",
+    "gallery/912569764_122098044117555641_8178290084241046198_n.jpg",
+    "gallery/912569775_122098044399555641_2308123516438842037_n.jpg",
+    "gallery/913592626_122098044177555641_8036572878561715906_n.jpg",
+    "gallery/913966752_122098044123555641_545038357880324697_n.jpg",
+    "gallery/914149670_122098044357555641_6174662430657542208_n.jpg"
+  ]
+}
