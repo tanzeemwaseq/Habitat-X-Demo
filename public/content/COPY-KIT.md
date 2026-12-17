@@ -58,6 +58,14 @@ npx --yes serve public -l 4173
 
 Cloudflare Pages uses the same `public/` folder via `wrangler.toml`.
 
+## GitHub Pages
+
+The repo deploys `public/` on every push to `main` via GitHub Actions (see the root `README.md`).
+
+Published URL: `https://tanzeemwaseq.github.io/Habitat-X-Demo/`
+
+In the GitHub repository, set **Settings → Pages → Source** to **GitHub Actions** once before the first deploy.
+
 Architecture types used by filters: `residential`, `commercial`, `institutional`.
 Statuses: `completed`, `ongoing`, `conceptual`.
 
