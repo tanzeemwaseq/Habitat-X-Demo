@@ -9,7 +9,7 @@
       content="HabitatX is an architecture, interior, and landscape practice based in Dhaka."
     />
     <link rel="canonical" href="https://habitatx.net/" />
-    <meta name="theme-color" content="#f4f2ea" />
+    <meta name="theme-color" content="#E9E9E9" />
     <meta name="color-scheme" content="light" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="HabitatX" />
@@ -55,7 +55,7 @@
           <p data-i18n="home.heroLead"></p>
           <div class="btn-row">
             <a class="btn btn--light" href="projects/index.html" data-i18n="home.explore"></a>
-            <a class="btn btn--ghost" href="contact.html" data-i18n="home.book" style="color:#f4f2ea;border-color:rgba(244,242,234,.45)"></a>
+            <a class="btn btn--ghost btn--on-dark" href="contact.html" data-i18n="home.book"></a>
           </div>
         </div>
         <div class="hero__controls">
@@ -67,20 +67,6 @@
       </section>
 
       <section class="section">
-        <div class="wrap split">
-          <div>
-            <p class="eyebrow" data-i18n="home.introEyebrow"></p>
-            <h2 data-i18n="home.introTitle"></h2>
-            <p class="lede" data-i18n="home.introBody"></p>
-            <a class="btn btn--ghost" href="about.html" data-i18n="home.aboutLink"></a>
-          </div>
-          <div class="frame frame--cover">
-            <img src="content/hero/04.svg" alt="" width="1200" height="800" />
-          </div>
-        </div>
-      </section>
-
-      <section class="section section--alt">
         <div class="wrap">
           <div class="section-head">
             <div>
@@ -90,53 +76,50 @@
             </div>
             <a class="btn btn--ghost" href="projects/index.html" data-i18n="home.viewAll"></a>
           </div>
-          <div class="project-grid project-grid--featured" data-featured-projects></div>
+          <div class="featured-groups">
+            <div class="featured-group">
+              <h3 data-i18n="home.featuredArch"></h3>
+              <div class="project-grid" data-featured-group="architecture"></div>
+            </div>
+            <div class="featured-group">
+              <h3 data-i18n="home.featuredInt"></h3>
+              <div class="project-grid" data-featured-group="interior"></div>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section class="section">
+      <section class="section section--alt" data-motion hidden>
         <div class="wrap">
           <div class="section-head">
             <div>
-              <p class="eyebrow" data-i18n="home.servicesEyebrow"></p>
-              <h2 data-i18n="home.servicesTitle"></h2>
-              <p class="lede" data-i18n="home.servicesLead"></p>
+              <p class="eyebrow" data-i18n="home.motionEyebrow"></p>
+              <h2 data-i18n="home.motionTitle"></h2>
+              <p class="lede" data-i18n="home.motionLead"></p>
             </div>
-            <a class="btn btn--ghost" href="services.html" data-i18n="nav.services"></a>
           </div>
-          <div class="service-grid">
-            <article class="service-card">
-              <h3 data-i18n="services.archTitle"></h3>
-              <p data-i18n="services.archBody"></p>
-            </article>
-            <article class="service-card">
-              <h3 data-i18n="services.intTitle"></h3>
-              <p data-i18n="services.intBody"></p>
-            </article>
-            <article class="service-card">
-              <h3 data-i18n="services.landTitle"></h3>
-              <p data-i18n="services.landBody"></p>
-            </article>
+          <div class="motion">
+            <div class="motion__stage">
+              <div data-motion-player></div>
+            </div>
+            <div class="motion__list" data-motion-list role="list"></div>
           </div>
         </div>
       </section>
 
-      <section class="section section--alt">
-        <div class="wrap split split--flip">
-          <div class="split__media frame frame--cover">
-            <img src="content/hero/02.svg" alt="" />
-          </div>
+      <section class="section section--tight studio-band">
+        <div class="wrap split">
           <div>
             <p class="eyebrow" data-i18n="home.studioEyebrow"></p>
             <h2 data-i18n="home.studioTitle"></h2>
             <p class="lede" data-i18n="home.studioBody"></p>
-            <div class="download" style="margin-top:1.25rem">
-              <div>
-                <strong data-i18n="download.title"></strong>
-                <p data-i18n="download.meta"></p>
-              </div>
-              <a class="btn" data-pdf href="content/downloads/habitatx-company-profile.pdf" download data-i18n="home.download"></a>
+            <div class="btn-row">
+              <a class="btn btn--ghost" href="about.html" data-i18n="home.aboutLink"></a>
+              <a class="btn btn--ghost" href="team.html" data-i18n="nav.team"></a>
             </div>
+          </div>
+          <div class="frame frame--cover">
+            <img src="content/hero/04.svg" alt="" width="1200" height="800" />
           </div>
         </div>
       </section>
@@ -147,7 +130,7 @@
           <p data-i18n="home.ctaBody"></p>
           <div class="btn-row">
             <a class="btn btn--light" href="contact.html" data-i18n="home.book"></a>
-            <a class="btn btn--ghost" href="estimator.html" data-i18n="nav.estimate" style="color:#f4f2ea;border-color:rgba(244,242,234,.4)"></a>
+            <a class="btn btn--ghost btn--on-dark" href="estimator.html" data-i18n="nav.estimate"></a>
           </div>
         </div>
       </section>
@@ -156,6 +139,7 @@
     <script src="js/layout.js" defer></script>
     <script src="js/hero.js" defer></script>
     <script src="js/projects.js" defer></script>
+    <script src="js/videos.js" defer></script>
     <script src="js/contact.js" defer></script>
   </body>
 </html>

@@ -5,8 +5,9 @@ It is currently under development. The domain has been bought, and until develop
 
 | Page / Heading           | Purpose                                                                                                                        |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
-| **Home**                 | Introduce the firm, communicate its identity, showcase selected projects and guide visitors to important sections.             |
+| **Home**                 | Hero, featured architecture/interior projects, optional In Motion video playlist, and a compact studio introduction. |
 | **About Us**             | Explain the firm's background, philosophy, vision, mission and approach to design.                                             |
+| **Meet the Team**        | Founders and studio team from `public/content/team/team.json`, with photographs from `team photos`. |
 | **Our Services**         | Present the architectural and interior design services offered.                                                                |
 | **Projects / Portfolio** | Showcase completed and ongoing architectural and interior design projects.                                                     |
 | **Project Details**      | Give individual projects their own pages with photographs, descriptions, floor plans, design concepts and project information. |
@@ -20,7 +21,7 @@ It is currently under development. The domain has been bought, and until develop
 
 2. Color Schemes:
 
-Off-white: #f4f2ea Olive: #5d5d41, Brown: #4b342e.  
+Soft Grey `#E9E9E9`, Warm Sand `#D1C485`, Taupe Grey `#8C8278`, Black `#000000`, Charcoal Brown `#44403C`.  
 3. Design: clean, sleek, professional  
   
 3. Contact info:  

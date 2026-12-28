@@ -16,18 +16,19 @@
     return category === "architecture" ? "frame frame--portrait" : "frame frame--landscape";
   }
 
+  function cardFrameClass() {
+    return "frame frame--square media-hover";
+  }
+
   function coverMarkup(project) {
     var src = hx().path(project.cover);
-    var size = project.category === "architecture" ? 'width="900" height="1200"' : 'width="1600" height="1000"';
     return (
       '<div class="' +
-      frameClass(project.category) +
+      cardFrameClass() +
       '">' +
       '<img src="' +
       src +
-      '" alt="" loading="lazy" ' +
-      size +
-      ">" +
+      '" alt="" loading="lazy" width="640" height="640">' +
       "</div>"
     );
   }
@@ -56,23 +57,39 @@
   }
 
   function featured() {
-    var host = document.querySelector("[data-featured-projects]");
-    if (!host) return;
-    var list = hx()
+    var groups = document.querySelectorAll("[data-featured-group]");
+    if (!groups.length) {
+      var host = document.querySelector("[data-featured-projects]");
+      if (!host) return;
+      var list = hx()
+        .getState()
+        .projects.filter(function (p) {
+          return p.featured;
+        })
+        .slice(0, 8);
+      renderGrid(host, list);
+      return;
+    }
+    var featuredList = hx()
       .getState()
       .projects.filter(function (p) {
         return p.featured;
-      })
-      .slice(0, 8);
-    renderGrid(host, list);
+      });
+    groups.forEach(function (group) {
+      var cat = group.getAttribute("data-featured-group");
+      var list = featuredList.filter(function (p) {
+        return p.category === cat;
+      });
+      var wrap = group.closest(".featured-group");
+      if (wrap) wrap.hidden = !list.length;
+      renderGrid(group, list);
+    });
   }
 
   function categoryPage() {
     var host = document.querySelector("[data-project-list]");
     if (!host) return;
     var category = host.getAttribute("data-project-list");
-    host.classList.toggle("project-grid--portrait", category === "architecture");
-    host.classList.toggle("project-grid--landscape", category !== "architecture");
     var filter = "all";
     var all = hx()
       .getState()
@@ -118,6 +135,117 @@
       var img = host.querySelector('[data-hub-cover="' + cat + '"]');
       if (img && first) img.src = hx().path(first.cover);
     });
+  }
+
+  function bindProjectGallery(root, gallery, asset, name) {
+    var hero = root.querySelector(".project-hero");
+    var main = root.querySelector("[data-gallery-main]");
+    var blur = root.querySelector("[data-gallery-blur]");
+    var thumbs = root.querySelector("[data-gallery-thumbs]");
+    var prev = root.querySelector("[data-gallery-prev]");
+    var next = root.querySelector("[data-gallery-next]");
+    if (!main || !thumbs || !hero) return;
+
+    var index = 0;
+    var many = gallery.length > 1;
+    var startX = 0;
+    var startY = 0;
+
+    function applyFit() {
+      if (!main.naturalWidth) return;
+      var imageRatio = main.naturalWidth / main.naturalHeight;
+      hero.classList.toggle("is-tall", imageRatio <= 1.15);
+    }
+
+    function show(i) {
+      index = (i + gallery.length) % gallery.length;
+      var src = asset(gallery[index]);
+      main.src = src;
+      main.alt = name + (index ? " " + (index + 1) : "");
+      if (blur) blur.src = src;
+      thumbs.querySelectorAll("button").forEach(function (btn, n) {
+        btn.setAttribute("aria-current", n === index ? "true" : "false");
+      });
+      var active = thumbs.querySelector('[aria-current="true"]');
+      if (active) {
+        // Scroll the strip only; scrollIntoView would also move the page.
+        thumbs.scrollTo({
+          left: active.offsetLeft - (thumbs.clientWidth - active.offsetWidth) / 2,
+          behavior: "smooth",
+        });
+      }
+      if (main.complete) applyFit();
+    }
+
+    main.addEventListener("load", applyFit);
+    window.addEventListener("resize", applyFit);
+    if (main.complete) applyFit();
+
+    thumbs.innerHTML = gallery
+      .map(function (src, i) {
+        return (
+          '<button type="button" aria-label="' +
+          (i + 1) +
+          '"><img src="' +
+          asset(src) +
+          '" alt="" loading="lazy" width="160" height="160"></button>'
+        );
+      })
+      .join("");
+
+    thumbs.addEventListener("click", function (e) {
+      var btn = e.target.closest("button");
+      if (!btn || !thumbs.contains(btn)) return;
+      var buttons = Array.prototype.slice.call(thumbs.children);
+      show(buttons.indexOf(btn));
+    });
+
+    if (prev) {
+      prev.hidden = !many;
+      prev.addEventListener("click", function () {
+        show(index - 1);
+      });
+    }
+    if (next) {
+      next.hidden = !many;
+      next.addEventListener("click", function () {
+        show(index + 1);
+      });
+    }
+
+    hero.addEventListener(
+      "touchstart",
+      function (e) {
+        if (e.target.closest("[data-project-panel]")) return;
+        startX = e.changedTouches[0].clientX;
+        startY = e.changedTouches[0].clientY;
+      },
+      { passive: true }
+    );
+    hero.addEventListener(
+      "touchend",
+      function (e) {
+        if (!many || e.target.closest("[data-project-panel]")) return;
+        var dx = e.changedTouches[0].clientX - startX;
+        var dy = e.changedTouches[0].clientY - startY;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+          show(index + (dx < 0 ? 1 : -1));
+        }
+      },
+      { passive: true }
+    );
+
+    document.addEventListener("keydown", function (e) {
+      if (!many) return;
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+      if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA" || e.target.isContentEditable)) {
+        return;
+      }
+      e.preventDefault();
+      show(index + (e.key === "ArrowRight" ? 1 : -1));
+    });
+
+    show(0);
   }
 
   function detail() {
@@ -181,49 +309,7 @@
           return hx().path("content/projects/" + category + "/" + slug + "/" + file);
         }
         var gallery = project.gallery && project.gallery.length ? project.gallery : [project.cover || "cover.svg"];
-        var stack = root.querySelector("[data-gallery-stack]");
-        var size =
-          category === "architecture" ? 'width="1200" height="1600"' : 'width="1600" height="1000"';
-        if (stack) {
-          stack.innerHTML = gallery
-            .map(function (src, i) {
-              return (
-                '<div class="' +
-                frameClass(category) +
-                '"><img src="' +
-                asset(src) +
-                '" alt="' +
-                project.name +
-                (i ? " " + (i + 1) : "") +
-                '" loading="' +
-                (i ? "lazy" : "eager") +
-                '" ' +
-                size +
-                "></div>"
-              );
-            })
-            .join("");
-        }
-        var aside = root.querySelector("[data-project-panel]");
-        if (aside) {
-          aside.classList.remove("is-in");
-          void aside.offsetWidth;
-          aside.classList.add("is-in");
-        }
-
-        var others = hx()
-          .getState()
-          .projects.filter(function (p) {
-            return p.category === category && p.slug !== slug;
-          });
-        var next = root.querySelector("[data-next-project]");
-        if (next && others[0]) {
-          next.hidden = false;
-          next.href = hx().path("projects/" + others[0].category + "/" + others[0].slug + "/index.html");
-          next.textContent = others[0].name;
-        } else if (next) {
-          next.hidden = true;
-        }
+        bindProjectGallery(root, gallery, asset, project.name);
 
         hx().applyI18n(root);
       })
@@ -261,5 +347,6 @@
     categoryPage();
     hub();
     detail();
+    document.addEventListener("habitatx:lang", featured);
   });
 })();

@@ -6,6 +6,12 @@ The website should position HabitatX as a professional architecture, interior, a
 
 The following guidelines should serve as the design and development reference for the website.
 
+## **Global development principle — Mobile-first**
+
+**Mobile-first development is mandatory.** All design and development must begin with the smallest practical screen size, then progressively enhance the layout and experience for tablets and desktops.
+
+Mobile responsiveness is a foundational requirement, not a final optimization step. This principle applies to every page, component, interaction, and feature throughout the website.
+
 # **1. Do's — What the website should have**
 
 ## **A. Visual design and overall experience**
@@ -14,9 +20,9 @@ Design priorities
 
 1\. **Maintain a clean, minimal aesthetic.**
 
-- Use warm off-white or cream as the primary background.
-- Use olive green as a restrained brand accent.
-- Use charcoal or dark grey for text.
+- Use Soft Grey `#E9E9E9` as the primary light background.
+- Use Warm Sand `#D1C485` as a restrained accent for highlights and CTA details.
+- Use Black `#000000` for headings and primary typography.
 - Maintain generous whitespace between sections.
 - Let architectural photography provide most of the visual impact.
 
@@ -29,14 +35,19 @@ Design priorities
 3\. **Prioritize high-quality architectural imagery.**
 
 - Use large photographs and renders.
-- Maintain consistent image ratios within project grids.
+- Maintain consistent image ratios within project grids. Showcase cards (projects, team, video thumbnails) use a compact 1:1 frame; heroes, project-detail galleries, and the video player may stay landscape.
 - Avoid excessive overlays, borders, and decorative elements.
 
-4\. **Make the website responsive.**
+4\. **Prioritize mobile-first responsive design.**
 
-- Design for desktop, tablet, and mobile.
-- Ensure navigation, galleries, forms, and calculators work on smaller screens.
-- Optimize images for performance.
+- Always follow a mobile-first development approach.
+- Start with mobile layouts and progressively adapt them for tablet and desktop screens.
+- Use flexible grids, spacing, typography, and image dimensions.
+- Ensure navigation, galleries, forms, calculators, and interactive components work naturally on touch devices.
+- Maintain appropriate readability, spacing, and visual hierarchy across screen sizes.
+- Avoid horizontal overflow, clipped content, overlapping elements, and unnecessarily compressed layouts.
+- Test every significant page and component at mobile, tablet, and desktop screen sizes.
+- Optimize images and assets for mobile performance.
 
 5\. **Maintain consistent spacing and alignment.**
 
@@ -55,7 +66,8 @@ Recommended navigation:
 | Home           | Homepage                           |
 | Projects       | Project portfolio                  |
 | Services       | Architecture, Interior, Landscape  |
-| Studio         | About, philosophy, team            |
+| Studio         | About and philosophy               |
+| Meet the Team  | Founders and studio team           |
 | Cost Estimator | Preliminary design cost calculator |
 | Contact        | Contact and appointment booking    |
 
@@ -67,6 +79,10 @@ Each navigation item should lead to a dedicated page, not simply scroll to a sec
 - Maintain a consistent header across pages.
 - Make the contact option easy to find.
 - Use a clear mobile navigation menu.
+- Keep the header compact: 64px from 768px wide, 56px below that.
+- At the top of a page the header is transparent and scrolls away with the content. It slides back in, fixed, after 50vh of scrolling (or at the end of pages too short to scroll that far).
+- Show horizontal links from 768px wide. Below that, use the hamburger panel with the same links.
+- Keep Contact as a plain link in the header, not a button.
 
 3\. **Use breadcrumbs where appropriate.**
 
@@ -98,19 +114,12 @@ Recommended project structure:
 
 **PROJECTS**
 
-[Jewel Barua - Architect in Dhaka, Bangladesh :: Behance](https://images.openai.com/static-rsc-4/-PPO2_deXKJwPAqGOZ__cq8Ma1MwPtNV3UddRUvS8VhUGD-OVL10CVxMDbcbAre_Jb1UmAruOdAfFTJJXXoVRwkhTmYksjmbNfZ5gSEzMcDz6sos2ijzBqS8ahPL1HHpY-cw7bQUT4II4TQ1IinffEqKtqFyQ4hsyVIj_ygyMsw?purpose=inline)
 
 **Architecture**
 
-Residential, commercial, institutional and other architectural projects.
-
-[Декоративная штукатурка в стиле минимализм - Компания Сеттеф](https://images.openai.com/static-rsc-4/qIAg4_xzlIV1H-NJ2qdILAT9McwP1ZzRQUATQU19vBv6o2DOeEce6P5AhGl_mUSeXkYc9SwVa_BrqwRwOw02IvLBzxKAcsZXWc1Yu0uUB8KUbe_-tkOGnUOWqezG327jFnr2lq4ZNAK6PtVS6DPOIzlPEyp3uMN9azd5_jlVTKw?purpose=inline)
 
 **Interior**
 
-Residential, commercial and other interior projects.
-
-Landscape can be introduced as a third category when sufficient projects are available.
 
 2\. **Create individual project detail pages.**
 
@@ -189,13 +198,13 @@ A preliminary cost calculator can be a useful lead-generation feature. However, 
 
 **PRELIMINARY DESIGN COST ESTIMATOR**
 
-[Anushri Pratishtha | 3 BHK Flats, 4 BHK Flats at Gulbai-tekra, Ahmedabad](https://images.openai.com/static-rsc-4/3KACW7DvkomcxADw0TJt4x_UyEyEBTeZn3uteLkkn8as-2eV2KlxDwhkOynSFTcD_4kCB66e1N44NqRCMJ4yTJTRuR5rCNgAWvaZ8K3esuTILavQBg3_sIH3cgdoh-N1IY3RMzmRQJctk0xqAo2SXSMOLfYf8G4bnzxiZAKknaY?purpose=inline)
+
 
 **Architecture Calculator**
 
 Estimate architectural design fees.
 
-[Komfort town 75 :: Behance](https://images.openai.com/static-rsc-4/-zo1oeaenmVtOWnD1rucItCHI9dyyz--VZgXuwcqScJZGNA_51MDCG8gd4f_7nLuSQWgRcQ6v23krZx93St33AMCAQxnaLWSpdnXd0NtcboZxaoPObQjplBdJ-mOT17dRFtZZSCrOw0p32gjwk5DwlTt4xrgB9DlMI5LxLwYj5Y?purpose=inline)
+
 
 **Interior Calculator**
 
@@ -344,6 +353,11 @@ Implementation guidelines:
 | Translation   | Don't rely on automated translations as the final professional Bangla content.           |
 | PDF           | Don't upload an outdated or excessively large portfolio document.                        |
 | Mobile        | Don't sacrifice usability for desktop-oriented visual effects.                           |
+| Responsive design | Don't treat mobile responsiveness as a final optimization step.                      |
+| Mobile layout | Don't simply shrink desktop layouts to fit smaller screens.                               |
+| Mobile usability | Don't sacrifice functionality, readability, or accessibility on smaller screens.      |
+| Mobile navigation | Don't use desktop-oriented navigation patterns that are awkward on touch devices.    |
+| Mobile overflow | Don't allow unintended horizontal scrolling, clipped content, or overlapping elements.  |
 | Performance   | Don't load every large project image immediately. Use optimized images and lazy loading. |
 
 # **3. Design system guidelines**
@@ -352,18 +366,17 @@ These should become the foundation for consistent implementation.
 
 ## **Color palette**
 
-Based on HabitatX's existing off-white and olive branding direction:
+Official HabitatX palette:
 
-| Role                 | Suggested color           |
-| -------------------- | ------------------------- |
-| Primary background   | Warm off-white `#F5F2EA`  |
-| Secondary background | Light cream `#EAE6DC`     |
-| Primary text         | Charcoal `#292A26`        |
-| Brand accent         | Olive green `#737A50`     |
-| Secondary text       | Muted grey `#77776F`      |
-| Borders              | Soft grey-beige `#DEDCD3` |
+| Role | Color |
+| ---- | ----- |
+| Primary light / section backgrounds | Soft Grey `#E9E9E9` |
+| Accent, highlights, CTA details | Warm Sand `#D1C485` |
+| Secondary text, borders, muted elements | Taupe Grey `#8C8278` |
+| Headings and primary typography | Black `#000000` |
+| Dark sections, footer, contrast | Charcoal Brown `#44403C` |
 
-Treat these as working design tokens and reconcile them with the existing brand assets before finalizing.
+Treat these as the design tokens in `public/styles.css`. Keep text contrast: sand fills use black type; charcoal and black fills use soft grey type.
 
 ## **Typography**
 
@@ -387,15 +400,20 @@ Use:
 | Desktop side padding | 48–64px                      |
 | Mobile side padding  | 20–24px                      |
 | Section spacing      | 80–120px desktop             |
-| Card gaps            | 20–32px                      |
+| Card gaps            | 12–20px in showcase grids    |
 | Border radius        | Minimal, approximately 2–6px |
-| Image ratios         | Consistent within each grid  |
+| Image ratios         | Square (1:1) on project, team, and video-thumbnail cards |
+| Project card size    | About 148px on small screens, 216–224px on desktop |
+| Team photo size      | About 140–192px; founders up to ~232px |
+| Video thumbnails     | About 60–72px squares beside the player |
+| Image hover          | ~15–20% charcoal/taupe veil on pointer devices; lift on hover; no veil on touch |
 
 These are starting points, not rigid requirements. Responsive adjustments should be made based on actual content.
 
 ## **Interaction guidelines**
 
-- Subtle hover effects on project cards.
+- Subtle hover effects on project, team, and video images: a light warm veil that clears, plus a 1.02 scale. Respect `prefers-reduced-motion` and skip the veil on touch devices.
+- A persistent bottom-right contact prompt (“Let’s Discuss Your Project”) linking to Contact. No auto-opening popups. Hide it on the Contact page.
 - Clear active navigation states.
 - Smooth but restrained transitions.
 - Visible keyboard focus states.
@@ -410,7 +428,7 @@ Here is the consolidated sitemap incorporating the requested features.
 
 **HOME**
 
-Hero · Introduction · Selected projects · Services · Studio preview · Contact CTA
+Hero · Featured projects · In Motion · Compact studio · Persistent contact prompt
 
 **PROJECTS**
 
@@ -455,7 +473,7 @@ Not every feature needs to be built simultaneously. I recommend the following ph
 
 | Priority  | Feature                               | Phase |
 | --------- | ------------------------------------- | ----- |
-| Essential | Responsive layout and design system   | 1     |
+| Essential | Mobile-first responsive foundation and design system | 1 |
 | Essential | Homepage and navigation               | 1     |
 | Essential | Separate project categories           | 1     |
 | Essential | Individual project pages              | 1     |

@@ -2,6 +2,12 @@
 
 Static marketing site for HabitatX. All pages and assets live in [`public/`](public/).
 
+**Palette:** Soft Grey `#E9E9E9`, Warm Sand `#D1C485`, Taupe Grey `#8C8278`, Black `#000000`, Charcoal Brown `#44403C`.
+
+**Homepage:** hero slideshow, featured architecture and interior projects, In Motion video playlist (when `content/videos.json` has entries), and a compact studio introduction.
+
+A floating “Let’s Discuss Your Project” control sits bottom-right on every page except Contact.
+
 ## Local preview
 
 Do not open `index.html` directly (`file://`). The site loads JSON with `fetch()`, which needs an HTTP server:

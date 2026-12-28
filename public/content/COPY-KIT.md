@@ -18,6 +18,43 @@ Edit `site.json`:
 
 Keep keys the same. Project names stay in the project files and are not translated unless you choose to.
 
+## Colour palette
+
+Tokens live in `public/styles.css`:
+
+- Soft Grey `#E9E9E9` — page and section backgrounds
+- Warm Sand `#D1C485` — accents, highlights, primary buttons
+- Taupe Grey `#8C8278` — secondary text, borders, muted UI
+- Black `#000000` — headings and body type
+- Charcoal Brown `#44403C` — footer, CTA band, hero overlay
+
+Showcase cards (projects, team, video thumbnails) are compact 1:1 frames. Approximate sizes: project covers 148px on phones and 216–224px on desktop; team 140–192px (founders up to ~232px); video playlist thumbs 60–72px. The In Motion player and project-detail galleries stay landscape. Pointer devices show a light charcoal/taupe veil that clears on hover.
+
+## Team
+
+Edit `team/team.json`. Photographs live in `team/team photos/` and are matched by name (for example `Waseque Shakil.png`). Do not invent missing roles or biographies.
+
+`team.html` splits **Founders** (Waseque Shakil, Nafisa Tasnim) from **Studio team**.
+
+## Videos (homepage In Motion)
+
+Edit `videos.json`:
+
+```json
+{
+  "videos": [
+    {
+      "title": "Project film title",
+      "youtubeId": "YouTube_ID",
+      "src": "",
+      "thumbnail": ""
+    }
+  ]
+}
+```
+
+Use `youtubeId` or a local file in `src` (for example `content/videos/studio.mp4`). The homepage section stays hidden until at least one playable video is listed. Playback is user-controlled (no autoplay).
+
 ## Projects
 
 Each project is a folder:
@@ -69,7 +106,7 @@ In the GitHub repository, set **Settings → Pages → Source** to **GitHub Acti
 Architecture types used by filters: `residential`, `commercial`, `institutional`.
 Statuses: `completed`, `ongoing`, `conceptual`.
 
-Set `"featured": true` in `project.json` to show a project on the homepage. The homepage lists up to eight featured projects.
+Set `"featured": true` in `project.json` to show a project on the homepage. Featured work is grouped by Architecture and Interior.
 
 ## Estimator
 

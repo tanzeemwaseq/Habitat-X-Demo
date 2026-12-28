@@ -81,6 +81,7 @@
       { id: "projects", href: path("projects/index.html"), key: "nav.projects" },
       { id: "services", href: path("services.html"), key: "nav.services" },
       { id: "about", href: path("about.html"), key: "nav.about" },
+      { id: "team", href: path("team.html"), key: "nav.team" },
       { id: "estimate", href: path("estimator.html"), key: "nav.estimate" },
       { id: "contact", href: path("contact.html"), key: "nav.contact" },
     ];
@@ -94,6 +95,42 @@
     return false;
   }
 
+  // The bar rests transparently at the top and scrolls away with the page. Once it
+  // is out of view it is docked above the viewport, then slides in past 50vh.
+  function bindHeaderScroll(host, panel) {
+    var queued = false;
+
+    function update() {
+      queued = false;
+      var y = window.scrollY;
+      var open = panel.classList.contains("is-open");
+      var docked = open || y > host.offsetHeight;
+      if (docked && !host.classList.contains("is-docked")) {
+        host.classList.add("is-docked");
+        if (open) host.classList.add("is-revealed");
+        void host.offsetHeight; // Park it before enabling the transition.
+        host.classList.add("is-animated");
+      } else if (!docked) {
+        host.classList.remove("is-docked", "is-animated");
+      }
+      // Pages too short to scroll 50vh reveal the bar at their end instead.
+      var end = document.documentElement.scrollHeight - window.innerHeight - 2;
+      var threshold = Math.min(window.innerHeight / 2, end);
+      host.classList.toggle("is-revealed", open || (docked && y >= threshold));
+    }
+
+    function queue() {
+      if (queued) return;
+      queued = true;
+      window.requestAnimationFrame(update);
+    }
+
+    window.addEventListener("scroll", queue, { passive: true });
+    window.addEventListener("resize", queue);
+    update();
+    return update;
+  }
+
   function renderHeader() {
     var host = document.getElementById("site-header");
     if (!host) return;
@@ -105,7 +142,7 @@
       .join("");
     var mobile = navItems()
       .map(function (item) {
-        var current = isActive(item.id) ? ' class="is-active"' : "";
+        var current = isActive(item.id) ? ' class="is-active" aria-current="page"' : "";
         return '<a href="' + item.href + '"' + current + ' data-i18n="' + item.key + '"></a>';
       })
       .join("");
@@ -129,16 +166,40 @@
       '<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" data-i18n-aria="nav.menu">' +
       "<span></span></button>" +
       "</div></div>" +
-      '<nav class="nav-panel" id="mobile-nav">' +
+      '<nav class="nav-panel" id="mobile-nav" aria-label="Mobile">' +
       mobile +
       "</nav>";
 
     var toggle = host.querySelector(".menu-toggle");
     var panel = host.querySelector("#mobile-nav");
+    var updateHeader = bindHeaderScroll(host, panel);
+
+    function setMenu(open) {
+      var key = open ? "nav.close" : "nav.menu";
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("data-i18n-aria", key);
+      toggle.setAttribute("aria-label", t(key));
+      panel.classList.toggle("is-open", open);
+      updateHeader();
+    }
+
+    function menuOpen() {
+      return panel.classList.contains("is-open");
+    }
+
     toggle.addEventListener("click", function () {
-      var open = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", open ? "false" : "true");
-      panel.classList.toggle("is-open", !open);
+      setMenu(!menuOpen());
+    });
+    document.addEventListener("click", function (e) {
+      if (menuOpen() && !host.contains(e.target)) setMenu(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape" || !menuOpen()) return;
+      setMenu(false);
+      toggle.focus();
+    });
+    window.matchMedia("(min-width: 768px)").addEventListener("change", function (e) {
+      if (e.matches && menuOpen()) setMenu(false);
     });
 
     host.querySelectorAll(".lang button").forEach(function (btn) {
@@ -205,6 +266,21 @@
       '<div class="footer-bottom"><span>&copy; ' +
       year +
       " HabitatX</span><span data-i18n=\"footer.demo\"></span></div></div>";
+  }
+
+  function renderFloatCta() {
+    if (page === "contact") return;
+    if (document.querySelector("[data-float-cta]")) return;
+    var wrap = document.createElement("div");
+    wrap.className = "float-cta";
+    wrap.setAttribute("data-float-cta", "");
+    wrap.innerHTML =
+      '<p class="float-cta__bubble" data-i18n="cta.floatLead"></p>' +
+      '<a class="float-cta__btn" href="' +
+      path("contact.html") +
+      '" data-i18n="cta.float"></a>';
+    document.body.appendChild(wrap);
+    applyI18n(wrap);
   }
 
   function bindCrumbs() {
@@ -274,6 +350,7 @@
         bindCrumbs();
         setLang(state.lang);
         bindPageFade();
+        renderFloatCta();
         document.addEventListener("habitatx:lang", function () {
           renderFooter();
           applyI18n(document);
