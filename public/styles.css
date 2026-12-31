@@ -107,6 +107,7 @@ html.is-leaving body {
   from {
     opacity: 0;
   }
+
   to {
     opacity: 1;
   }
@@ -288,12 +289,10 @@ body:is([data-page="home"], [data-page="project"]) .site-header:not(.is-docked):
   inset: 0 0 -1.75rem;
   z-index: -1;
   pointer-events: none;
-  background: linear-gradient(
-    to bottom,
-    color-mix(in srgb, var(--charcoal) 84%, transparent),
-    color-mix(in srgb, var(--charcoal) 70%, transparent) 45%,
-    transparent
-  );
+  background: linear-gradient(to bottom,
+      color-mix(in srgb, var(--charcoal) 84%, transparent),
+      color-mix(in srgb, var(--charcoal) 70%, transparent) 45%,
+      transparent);
 }
 
 body[data-page="project"] .site-header:not(.is-docked)::before {
@@ -557,7 +556,7 @@ body:is([data-page="home"], [data-page="project"]) .site-header:not(.is-docked) 
   padding: 0;
 }
 
-.footer-col li + li {
+.footer-col li+li {
   margin-top: 0.4rem;
 }
 
@@ -685,12 +684,10 @@ body:is([data-page="home"], [data-page="project"]) .site-header:not(.is-docked) 
 .hero__veil {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    to top,
-    color-mix(in srgb, var(--charcoal) 72%, transparent),
-    color-mix(in srgb, var(--charcoal) 18%, transparent) 55%,
-    transparent
-  );
+  background: linear-gradient(to top,
+      color-mix(in srgb, var(--charcoal) 72%, transparent),
+      color-mix(in srgb, var(--charcoal) 18%, transparent) 55%,
+      transparent);
   pointer-events: none;
 }
 
@@ -773,42 +770,34 @@ body:is([data-page="home"], [data-page="project"]) .site-header:not(.is-docked) 
 .ph {
   background:
     linear-gradient(180deg, color-mix(in srgb, var(--cream) 18%, transparent), transparent 40%),
-    repeating-linear-gradient(
-      135deg,
+    repeating-linear-gradient(135deg,
       var(--taupe) 0 18px,
-      var(--charcoal) 18px 36px
-    );
+      var(--charcoal) 18px 36px);
   position: relative;
 }
 
 .ph--interior {
   background:
     linear-gradient(180deg, color-mix(in srgb, var(--cream) 16%, transparent), transparent 40%),
-    repeating-linear-gradient(
-      135deg,
+    repeating-linear-gradient(135deg,
       var(--warm-sand) 0 18px,
-      var(--charcoal) 18px 36px
-    );
+      var(--charcoal) 18px 36px);
 }
 
 .ph--landscape {
   background:
     linear-gradient(180deg, color-mix(in srgb, var(--cream) 16%, transparent), transparent 40%),
-    repeating-linear-gradient(
-      135deg,
+    repeating-linear-gradient(135deg,
       var(--taupe) 0 18px,
-      var(--warm-sand) 18px 36px
-    );
+      var(--warm-sand) 18px 36px);
 }
 
 .ph--studio {
   background:
     linear-gradient(180deg, color-mix(in srgb, var(--cream) 14%, transparent), transparent 45%),
-    repeating-linear-gradient(
-      90deg,
+    repeating-linear-gradient(90deg,
       var(--line) 0 22px,
-      var(--soft-grey) 22px 44px
-    );
+      var(--soft-grey) 22px 44px);
 }
 
 .ph__label {
@@ -894,8 +883,8 @@ body:is([data-page="home"], [data-page="project"]) .site-header:not(.is-docked) 
 
   .media-hover:hover::after,
   .media-hover:focus-within::after,
-  a:hover > .media-hover::after,
-  a:focus-visible > .media-hover::after,
+  a:hover>.media-hover::after,
+  a:focus-visible>.media-hover::after,
   a:hover .media-hover::after,
   a:focus-visible .media-hover::after,
   .motion__item:hover .media-hover::after,
@@ -1055,7 +1044,7 @@ body:is([data-page="home"], [data-page="project"]) .site-header:not(.is-docked) 
   font-size: var(--text-sm);
 }
 
-.team-card li + li {
+.team-card li+li {
   margin-top: 0.2rem;
 }
 
@@ -1071,7 +1060,7 @@ body:is([data-page="home"], [data-page="project"]) .site-header:not(.is-docked) 
   letter-spacing: 0.08em;
 }
 
-.team-section + .team-section {
+.team-section+.team-section {
   margin-top: 3.25rem;
 }
 
@@ -1099,6 +1088,7 @@ body:is([data-page="home"], [data-page="project"]) .site-header:not(.is-docked) 
 }
 
 @media (min-width: 700px) {
+
   .service-grid,
   .info-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1312,13 +1302,13 @@ body[data-page="project"] {
   flex-direction: column;
   justify-content: flex-start;
   color: var(--on-dark);
-  background: color-mix(in srgb, var(--charcoal) 78%, transparent);
+  background: color-mix(in srgb, var(--black) 50%, transparent);
   backdrop-filter: blur(10px);
   overflow-x: hidden;
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
-  scrollbar-color: color-mix(in srgb, var(--taupe) 55%, transparent) transparent;
+  scrollbar-color: color-mix(in srgb, var(--taupe) 50%, transparent) transparent;
 }
 
 .project-hero__info::-webkit-scrollbar {
